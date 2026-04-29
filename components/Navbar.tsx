@@ -6,8 +6,8 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto flex justify-between items-center">
         <Link href="/" className="flex items-center gap-2 group">
           <span className="text-2xl group-hover:rotate-12 transition-transform duration-300">🛠</span>
-          <h1 className="font-bold text-xl tracking-tight bg-gradient-to-r from-gray-900 to-gray-600 bg-clip-text text-transparent">
-            Hardware Shop
+          <h1 className="font-bold text-xl tracking-tight bg-gradient-to-r from-gray-900 to-gray-600 bg-clip-text text-transparent uppercase">
+            agbtechnologies
           </h1>
         </Link>
         <div className="flex gap-8 items-center font-medium text-gray-600">

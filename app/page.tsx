@@ -15,8 +15,8 @@ export default function Home() {
           </div>
 
           <div className="relative z-10">
-            <h1 className="text-5xl md:text-7xl font-extrabold text-white mb-6 tracking-tight">
-              Welcome to <span className="text-blue-400">Hardware Shop</span> 🔧
+            <h1 className="text-5xl md:text-7xl font-extrabold text-white mb-6 tracking-tight uppercase">
+              Welcome to <span className="text-blue-400">agbtechnologies</span> 🔧
             </h1>
             <p className="text-xl md:text-2xl text-gray-300 max-w-2xl mx-auto mb-10 leading-relaxed">
               Professional tools, premium materials, and everything you need to build your dreams.
